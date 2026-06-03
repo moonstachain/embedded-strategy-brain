@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.bak
+.DS_Store
+# never publish injected outputs that may carry private dashboard content
+*_brain.html
+!examples/demo-cockpit_brain.html

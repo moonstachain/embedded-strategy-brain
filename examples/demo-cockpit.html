@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurora · 战略指挥看板 · 示例</title>
+<style>
+:root{
+  --bg0:#0a0913; --bg1:#141026; --bg2:#1c1638;
+  --gold:#E7C97C; --gold-hi:#F9EDC4;
+  --violet:#B98BF2; --mint:#57D6C6; --rose:#F0708F;
+  --txt:#F2ECF9; --muted:#ABA1C4; --line:rgba(255,255,255,.10);
+  --glass:rgba(255,255,255,.05); --glass-brd:rgba(255,255,255,.12);
+  --serif:"Noto Serif SC",Georgia,serif; --sans:system-ui,"Noto Sans SC",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--sans);color:var(--txt);line-height:1.7;
+  background:
+    radial-gradient(900px 600px at 85% -5%, rgba(185,139,242,.16), transparent 60%),
+    radial-gradient(800px 560px at 8% 10%, rgba(87,214,198,.10), transparent 58%),
+    linear-gradient(170deg,#0a0913,#141026 45%,#0b0816);
+  background-attachment:fixed;min-height:100vh}
+.wrap{max-width:1100px;margin:0 auto;padding:56px 26px 120px}
+.kicker{display:inline-block;color:var(--gold);font-weight:800;letter-spacing:.28em;
+  font-size:11px;text-transform:uppercase;border:1px solid var(--glass-brd);
+  background:var(--glass);padding:7px 14px;border-radius:30px}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(30px,5vw,52px);line-height:1.12;margin:18px 0 12px;
+  background:linear-gradient(120deg,#fff,var(--gold-hi) 45%,var(--gold));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.sub{font-size:16px;color:var(--muted);max-width:620px}
+.sub b{color:var(--gold-hi)}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0 10px}
+.kpi{border:1px solid var(--glass-brd);background:var(--glass);border-radius:16px;padding:18px;backdrop-filter:blur(10px)}
+.kpi .n{font-family:var(--serif);font-weight:900;font-size:30px;color:var(--gold-hi)}
+.kpi .l{font-size:12.5px;color:var(--muted);margin-top:4px}
+section{margin-top:40px}
+h2{font-family:var(--serif);font-size:22px;color:var(--gold);margin-bottom:8px}
+.card{border:1px solid var(--glass-brd);background:var(--glass);border-radius:16px;padding:20px;margin-top:12px}
+.card h3{font-size:16px;margin-bottom:6px}
+.card p{font-size:14px;color:var(--muted)}
+.tag{display:inline-block;font-size:11px;color:var(--mint);border:1px solid rgba(87,214,198,.3);
+  padding:3px 9px;border-radius:20px;margin-right:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="kicker">Aurora Labs · 示例看板</span>
+  <h1>把单点优势<br>放大成品类垄断</h1>
+  <p class="sub">这是一张<b>合成示例</b>战略看板，用于演示「嵌入式策略大脑 AI」。
+  产品力已满格，下一程的十倍增长不在产品，而在<b>让品牌被看见</b>。</p>
+
+  <div class="kpis">
+    <div class="kpi"><div class="n">¥3.2M</div><div class="l">本年目标营收</div></div>
+    <div class="kpi"><div class="n">38%</div><div class="l">头部客户集中度</div></div>
+    <div class="kpi"><div class="n">5</div><div class="l">可复制标准品 SKU</div></div>
+    <div class="kpi"><div class="n">9.2</div><div class="l">产品力评分 /10</div></div>
+  </div>
+
+  <section>
+    <h2>三大战役</h2>
+    <div class="card"><span class="tag">5/5 信念</span>
+      <h3>标准品复制</h3>
+      <p>既是当年现金流引擎，又是拆掉「头部集中度 38%」单点风险的引信——同时解决增长与活命两件事。</p></div>
+    <div class="card"><span class="tag">4/5 信念</span>
+      <h3>品牌破冰</h3>
+      <p>把优势变成「可被看见的证据」，而不是叫卖；前台留给渠道伙伴，自己做幕后底座。</p></div>
+    <div class="card"><span class="tag">3/5 信念</span>
+      <h3>工艺数字孪生</h3>
+      <p>把创始人脑中的判断系统化，才能真正把生产交出去、把时间赎回来。</p></div>
+  </section>
+
+  <section>
+    <h2>边界铁律</h2>
+    <div class="card"><h3>可量化的交给系统，不可量化的留给人</h3>
+      <p>手艺 / 美学 / 判断 / 关系——这四样是存在的意义，坚决不外包。自动化的价值是赎回时间，不是替代人。</p></div>
+  </section>
+</div>
+</body>
+</html>
